@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Samostalni-2026-Pavle-Miletic", "Samostalni-2026-Pavle-Miletic.csproj", "{BBB832E5-5375-42BD-AC5D-3353BFBFB6B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBB832E5-5375-42BD-AC5D-3353BFBFB6B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBB832E5-5375-42BD-AC5D-3353BFBFB6B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBB832E5-5375-42BD-AC5D-3353BFBFB6B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBB832E5-5375-42BD-AC5D-3353BFBFB6B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7C9C69D-0C89-44E5-9AA4-520B2F991A67}
+	EndGlobalSection
+EndGlobal
